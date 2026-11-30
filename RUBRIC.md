@@ -47,3 +47,14 @@ The live appointment is assigned individually for Dec 7–11, 2026. Allow eight 
 | Report, environment and validation | pp. 3–4. [Fixed design](experiments/design.json), [weight lock](results/locked_lambda.json) and [individual test observations](results/test_runs.csv) support the procedure. |
 | Report, quantitative and qualitative results | pp. 4–6. Tables 1–3 define populations, Figure 1 contrasts routes on one measured map, and Table 4 explains failures and a fixed-price counterexample. [Paired cases](results/pairs.csv) and [map-specific detours](results/by_map.csv) retain underlying measurements. |
 | Report, limitations, future work, conclusions, novelty, references and format | pp. 1–2 and 7 explain scope, literature and implications. The seven-page Letter PDF includes its references. Names, numbers, group statement if applicable, and GitHub URL await student confirmation. |
+
+## Verification on November 30, 2026
+
+| Check | Observed result |
+|---|---|
+| Fresh local checkout and new Python 3.15.2 virtual environment | The documented installation, generation, single-case, interactive and PDF-build commands ran successfully. The checkout preserved the supplied PDFs byte for byte. |
+| `python -m unittest discover -v` | All 10 tests passed, including 288 explicit expanded-graph Dijkstra comparisons and 80 independent baseline comparisons. |
+| `python -m warehouse.evaluate tune`, then `test`, then `figures` | The development stage locked weight 8. The test stage produced 1,080 planner records for 360 held-out cases with 3,240 timing trials. Both SVGs regenerated. |
+| `python -m warehouse.evaluate all --output tmp/replay` | Every non-timing CSV field, both figures, the tuning lock and paired statistics matched the published outputs. Each recorded test runtime equals the median of its three positive clock measurements. |
+| Scripted live sequence and separate fixed-price example | Fixtures distinguished a detour, an unaffordable connected route, a disconnected goal and a soft violation with a feasible alternative. The student still needs to time the spoken delivery. |
+| PDF inspection | Every output page was rendered and inspected. Both PDFs use US Letter. All visible text is at least 10 pt and at least 37.9 pt from the nearest page edge. The report has six distinct linked scholarly references. |

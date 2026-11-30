@@ -1,10 +1,12 @@
 # Evaluation protocol and data dictionary
 
-The preregistered settings in `design.json` control six combinations of size and hazard density. Each combination uses its own seeds. Every planner sees the same endpoints, walls, penalties and budget for a given row of `pairs.csv`. Disconnected maps and cap failures stay in the evaluation. The three caps on each map share that map, so the 360 test cases comprise 120 independent seed draws with repeated measurements. The terms zero, tight and loose identify fixed formulas. Actual feasibility depends on the map.
+The settings recorded in `design.json` before test evaluation control six combinations of size and hazard density. Each combination uses its own seeds. Every planner sees the same endpoints, walls, penalties and budget for a given row of `pairs.csv`. Disconnected maps and cap failures stay in the evaluation. The three caps on each map share that map, so the 360 test cases comprise 120 independent seed draws with repeated measurements. The terms zero, tight and loose identify fixed formulas. Actual feasibility depends on the map.
 
 ## Development and test
 
 The soft planner chooses a single weight using only 48 development maps. The first criterion maximizes the count of cap-compliant routes across the 144 development map-budget cases. Among ties, prefer less total travel over all returned routes, then the smaller weight. The baselines return a route whenever the endpoints connect, so development return counts are invariant across weights. The lock records the chosen weight and fingerprints of the design, map model, planners and evaluation code. The command `test` requires this lock.
+
+After the first evaluation, a separate regression exposed overflow for an extreme, manually entered soft weight. The final release uses exact integer priorities and adds a teaching-only map. Tuning and testing were repeated under the original design. The winning weight, test outcomes and expansion counts reproduced exactly. The published clock values are from the final run.
 
 ## Tables
 

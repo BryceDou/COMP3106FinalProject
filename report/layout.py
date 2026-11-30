@@ -97,6 +97,7 @@ class Document:
         if self.y < 58:
             raise ValueError(f"{self.kind} page {self.page_count} exceeds the text area ({self.y:.1f}).")
         self.pdf.setStrokeColor(RULE)
+        self.pdf.setLineWidth(1)
         self.pdf.line(MARGIN, 54, WIDTH - MARGIN, 54)
         self.pdf.setFillColor(MUTED)
         self.pdf.setFont("Helvetica", 10)
