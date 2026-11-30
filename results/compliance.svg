@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="465" viewBox="0 0 800 465" role="img" aria-label="Which planners return a route within the cap?">
+<title>Which planners return a route within the cap?</title><desc>Each bar includes every held-out map at that cap. Counts above the bars show compliant routes.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="25.00" y="40.00" text-anchor="start" font-size="26" font-weight="700" fill="#253549">Which planners return a route within the cap?</text>
+<text x="25.00" y="72.00" text-anchor="start" font-size="16" font-weight="400" fill="#253549">Each bar includes every held-out map at that cap. Counts above the bars show compliant routes.</text>
+<line x1="85.00" y1="350.00" x2="744.00" y2="350.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="355.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">0%</text>
+<line x1="85.00" y1="290.00" x2="744.00" y2="290.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="295.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">25%</text>
+<line x1="85.00" y1="230.00" x2="744.00" y2="230.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="235.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">50%</text>
+<line x1="85.00" y1="170.00" x2="744.00" y2="170.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="175.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">75%</text>
+<line x1="85.00" y1="110.00" x2="744.00" y2="110.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="115.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">100%</text>
+<rect x="126.8" y="350.0" width="38" height="0.0" fill="#38465c"/>
+<text x="145.83" y="343.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">0</text>
+<rect x="175.8" y="280.0" width="38" height="70.0" fill="#b25316"/>
+<text x="194.83" y="273.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">35</text>
+<rect x="224.8" y="280.0" width="38" height="70.0" fill="#157366"/>
+<text x="243.83" y="273.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">35</text>
+<text x="194.83" y="377.00" text-anchor="middle" font-size="16" font-weight="700" fill="#253549">Zero</text>
+<rect x="346.5" y="334.0" width="38" height="16.0" fill="#38465c"/>
+<text x="365.50" y="327.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">8</text>
+<rect x="395.5" y="194.0" width="38" height="156.0" fill="#b25316"/>
+<text x="414.50" y="187.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">78</text>
+<rect x="444.5" y="194.0" width="38" height="156.0" fill="#157366"/>
+<text x="463.50" y="187.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">78</text>
+<text x="414.50" y="377.00" text-anchor="middle" font-size="16" font-weight="700" fill="#253549">Tight</text>
+<rect x="566.2" y="250.0" width="38" height="100.0" fill="#38465c"/>
+<text x="585.17" y="243.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">50</text>
+<rect x="615.2" y="142.0" width="38" height="208.0" fill="#b25316"/>
+<text x="634.17" y="135.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">104</text>
+<rect x="664.2" y="142.0" width="38" height="208.0" fill="#157366"/>
+<text x="683.17" y="135.00" text-anchor="middle" font-size="15" font-weight="400" fill="#253549">104</text>
+<text x="634.17" y="377.00" text-anchor="middle" font-size="16" font-weight="700" fill="#253549">Loose</text>
+<line x1="140.00" y1="416.00" x2="162.00" y2="416.00" stroke="#38465c" stroke-width="6"/>
+<text x="170.00" y="421.00" text-anchor="start" font-size="16" font-weight="400" fill="#253549">Distance</text>
+<line x1="325.00" y1="416.00" x2="347.00" y2="416.00" stroke="#b25316" stroke-width="6"/>
+<text x="355.00" y="421.00" text-anchor="start" font-size="16" font-weight="400" fill="#253549">Soft penalty</text>
+<line x1="510.00" y1="416.00" x2="532.00" y2="416.00" stroke="#157366" stroke-width="6"/>
+<text x="540.00" y="421.00" text-anchor="start" font-size="16" font-weight="400" fill="#253549">Hard cap</text>
+</g></svg>

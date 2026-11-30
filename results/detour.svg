@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="465" viewBox="0 0 800 465" role="img" aria-label="How many additional steps buy compliance?">
+<title>How many additional steps buy compliance?</title><desc>Curves show the share of feasible cases whose hard-cap detour is at most the horizontal value.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="25.00" y="40.00" text-anchor="start" font-size="26" font-weight="700" fill="#253549">How many additional steps buy compliance?</text>
+<text x="25.00" y="72.00" text-anchor="start" font-size="16" font-weight="400" fill="#253549">Curves show the share of feasible cases whose hard-cap detour is at most the horizontal value.</text>
+<line x1="85.00" y1="350.00" x2="744.00" y2="350.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="355.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">0%</text>
+<line x1="85.00" y1="290.00" x2="744.00" y2="290.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="295.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">25%</text>
+<line x1="85.00" y1="230.00" x2="744.00" y2="230.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="235.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">50%</text>
+<line x1="85.00" y1="170.00" x2="744.00" y2="170.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="175.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">75%</text>
+<line x1="85.00" y1="110.00" x2="744.00" y2="110.00" stroke="#ced7dd" stroke-width="1"/>
+<text x="73.00" y="115.00" text-anchor="end" font-size="16" font-weight="400" fill="#253549">100%</text>
+<line x1="85.00" y1="350.00" x2="85.00" y2="355.00" stroke="#7d8996" stroke-width="1"/>
+<text x="85.00" y="375.00" text-anchor="middle" font-size="16" font-weight="400" fill="#253549">0</text>
+<line x1="216.80" y1="350.00" x2="216.80" y2="355.00" stroke="#7d8996" stroke-width="1"/>
+<text x="216.80" y="375.00" text-anchor="middle" font-size="16" font-weight="400" fill="#253549">2</text>
+<line x1="348.60" y1="350.00" x2="348.60" y2="355.00" stroke="#7d8996" stroke-width="1"/>
+<text x="348.60" y="375.00" text-anchor="middle" font-size="16" font-weight="400" fill="#253549">4</text>
+<line x1="480.40" y1="350.00" x2="480.40" y2="355.00" stroke="#7d8996" stroke-width="1"/>
+<text x="480.40" y="375.00" text-anchor="middle" font-size="16" font-weight="400" fill="#253549">6</text>
+<line x1="612.20" y1="350.00" x2="612.20" y2="355.00" stroke="#7d8996" stroke-width="1"/>
+<text x="612.20" y="375.00" text-anchor="middle" font-size="16" font-weight="400" fill="#253549">8</text>
+<line x1="744.00" y1="350.00" x2="744.00" y2="355.00" stroke="#7d8996" stroke-width="1"/>
+<text x="744.00" y="375.00" text-anchor="middle" font-size="16" font-weight="400" fill="#253549">10</text>
+<polyline points="85,350 85.00,350.00 85.00,164.86 216.80,164.86 216.80,110.00 744,110.00" fill="none" stroke="#38465c" stroke-width="3" />
+<line x1="100.00" y1="431.00" x2="124.00" y2="431.00" stroke="#38465c" stroke-width="4"/>
+<text x="132.00" y="436.00" text-anchor="start" font-size="16" font-weight="400" fill="#253549">Zero (n = 35)</text>
+<polyline points="85,350 85.00,350.00 85.00,156.15 216.80,156.15 216.80,146.92 348.60,146.92 348.60,128.46 480.40,128.46 480.40,125.38 612.20,125.38 612.20,119.23 744.00,119.23 744.00,110.00 744,110.00" fill="none" stroke="#b25316" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="321.00" y1="431.00" x2="345.00" y2="431.00" stroke="#b25316" stroke-width="4"/>
+<text x="353.00" y="436.00" text-anchor="start" font-size="16" font-weight="400" fill="#253549">Tight (n = 78)</text>
+<polyline points="85,350 85.00,350.00 85.00,112.31 216.80,112.31 216.80,110.00 744,110.00" fill="none" stroke="#157366" stroke-width="3" stroke-dasharray="2 4"/>
+<line x1="542.00" y1="431.00" x2="566.00" y2="431.00" stroke="#157366" stroke-width="4"/>
+<text x="574.00" y="436.00" text-anchor="start" font-size="16" font-weight="400" fill="#253549">Loose (n = 104)</text>
+<text x="414.50" y="402.00" text-anchor="middle" font-size="16" font-weight="400" fill="#253549">Additional steps over a shortest-distance route</text>
+</g></svg>

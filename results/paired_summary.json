@@ -1,0 +1,98 @@
+{
+  "all_feasible_hard_vs_shortest": {
+    "hard_extra_steps_vs_shortest": {
+      "n": 217,
+      "mean": 0.4608294930875576,
+      "median": 0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "min": 0,
+      "max": 10,
+      "positive_count": 24
+    },
+    "hard_extra_pct_vs_shortest": {
+      "n": 217,
+      "mean": 0.9924357349723008,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "min": 0.0,
+      "max": 45.45454545454545,
+      "positive_count": 24
+    },
+    "hard_exposure_saved_vs_shortest": {
+      "n": 217,
+      "mean": 9.682027649769585,
+      "median": 6,
+      "q1": 0.0,
+      "q3": 15.0,
+      "min": 0,
+      "max": 47,
+      "positive_count": 159
+    }
+  },
+  "both_compliant_hard_soft": {
+    "soft_extra_steps_vs_hard": {
+      "n": 217,
+      "mean": 1.6866359447004609,
+      "median": 0,
+      "q1": 0.0,
+      "q3": 2.0,
+      "min": 0,
+      "max": 16,
+      "positive_count": 80
+    },
+    "hard_minus_soft_exposure": {
+      "n": 217,
+      "mean": 7.981566820276497,
+      "median": 6,
+      "q1": 1.0,
+      "q3": 11.0,
+      "min": 0,
+      "max": 35,
+      "positive_count": 168
+    }
+  },
+  "per_map_mean_detour": {
+    "n": 104,
+    "mean": 0.46474358974358976,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "min": 0,
+    "max": 5,
+    "positive_count": 24
+  },
+  "per_cap_detour": {
+    "loose": {
+      "n": 104,
+      "mean": 0.019230769230769232,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "min": 0,
+      "max": 2,
+      "positive_count": 1
+    },
+    "tight": {
+      "n": 78,
+      "mean": 1.0512820512820513,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "min": 0,
+      "max": 10,
+      "positive_count": 15
+    },
+    "zero": {
+      "n": 35,
+      "mean": 0.45714285714285713,
+      "median": 0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "min": 0,
+      "max": 2,
+      "positive_count": 8
+    }
+  }
+}

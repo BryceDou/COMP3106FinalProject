@@ -1,0 +1,906 @@
+{
+  "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "clock": "Median of three single-call wall-clock measurements using perf_counter_ns, including search and returned-path reconstruction, excluding map generation, external audits and file I/O. Rotate planner order across repetitions.",
+  "lambda": 8,
+  "hashes": {
+    "experiments/design.json": "23b1c2876b88557f46591f9deb2f6f3b37a504ae5f9b9cd70279d65cea8b3025",
+    "warehouse/model.py": "1cdd31f884734a355f3048410a596fbe8d855867c329044fbf07ed44a92b5996",
+    "warehouse/planners.py": "5a521cdbfa788a72571687bd6316143bb36027db9d95b2d5598018d6e0258719",
+    "warehouse/evaluate.py": "f8530b99fa97f6e0fee82bff745d0dc66d24bd8d53dd114e672d616a76d20338"
+  },
+  "development_maps": [
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 10000
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 10001
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 10002
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 10003
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 10004
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 10005
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 10006
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 10007
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 10100
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 10101
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 10102
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 10103
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 10104
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 10105
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 10106
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 10107
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 11000
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 11001
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 11002
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 11003
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 11004
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 11005
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 11006
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 11007
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 11100
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 11101
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 11102
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 11103
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 11104
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 11105
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 11106
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 11107
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 12000
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 12001
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 12002
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 12003
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 12004
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 12005
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 12006
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 12007
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 12100
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 12101
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 12102
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 12103
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 12104
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 12105
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 12106
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 12107
+    }
+  ],
+  "test_maps": [
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50000
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50001
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50002
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50003
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50004
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50005
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50006
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50007
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50008
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50009
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50010
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50011
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50012
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50013
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50014
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50015
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50016
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50017
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50018
+    },
+    {
+      "size": 12,
+      "density": 0.15,
+      "seed": 50019
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50100
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50101
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50102
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50103
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50104
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50105
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50106
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50107
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50108
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50109
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50110
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50111
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50112
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50113
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50114
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50115
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50116
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50117
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50118
+    },
+    {
+      "size": 12,
+      "density": 0.35,
+      "seed": 50119
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51000
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51001
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51002
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51003
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51004
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51005
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51006
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51007
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51008
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51009
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51010
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51011
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51012
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51013
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51014
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51015
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51016
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51017
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51018
+    },
+    {
+      "size": 24,
+      "density": 0.15,
+      "seed": 51019
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51100
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51101
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51102
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51103
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51104
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51105
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51106
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51107
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51108
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51109
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51110
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51111
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51112
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51113
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51114
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51115
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51116
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51117
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51118
+    },
+    {
+      "size": 24,
+      "density": 0.35,
+      "seed": 51119
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52000
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52001
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52002
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52003
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52004
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52005
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52006
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52007
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52008
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52009
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52010
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52011
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52012
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52013
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52014
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52015
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52016
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52017
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52018
+    },
+    {
+      "size": 36,
+      "density": 0.15,
+      "seed": 52019
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52100
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52101
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52102
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52103
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52104
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52105
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52106
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52107
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52108
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52109
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52110
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52111
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52112
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52113
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52114
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52115
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52116
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52117
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52118
+    },
+    {
+      "size": 36,
+      "density": 0.35,
+      "seed": 52119
+    }
+  ],
+  "settings": {
+    "version": 1,
+    "sizes": [
+      12,
+      24,
+      36
+    ],
+    "hazard_densities": [
+      0.15,
+      0.35
+    ],
+    "development": {
+      "seed_base": 10000,
+      "replicates_per_setting": 8
+    },
+    "test": {
+      "seed_base": 50000,
+      "replicates_per_setting": 20
+    },
+    "seed_formula": "seed_base + 1000 * size_index + 100 * density_index + replicate_index (all indices start at 0)",
+    "budgets": {
+      "zero": [
+        0,
+        1
+      ],
+      "tight": [
+        1,
+        3
+      ],
+      "loose": [
+        1,
+        1
+      ]
+    },
+    "budget_formula": "floor((side_length - 1) * numerator / denominator), in exposure units",
+    "lambda_candidates": [
+      0,
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      8
+    ],
+    "tuning_rule": "Maximize compliant routes across development map-budget cases. Break ties by the lowest total length across all returned routes (each map weighted once per budget), then by the smallest lambda.",
+    "test_repeats": 3,
+    "runtime_definition": "Median of three single-call wall-clock measurements using perf_counter_ns, including search and returned-path reconstruction, excluding map generation, external audits and file I/O. Rotate planner order across repetitions."
+  }
+}

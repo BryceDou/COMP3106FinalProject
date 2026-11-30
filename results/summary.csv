@@ -1,0 +1,4 @@
+method,cases,returned,compliant,no_path,returned_over_cap,return_rate,compliance_given_return,compliant_yield,median_length_returned,median_exposure_returned,median_expanded_all,median_runtime_ms_all,disconnected_cases,budget_infeasible_cases
+hard,360,217,217,143,0,0.6027777777777777,1.0,0.6027777777777777,46,10,82.0,0.1431,42,101
+shortest,360,318,58,42,260,0.8833333333333333,0.18238993710691823,0.16111111111111112,46.0,18.0,67.0,0.11975,42,101
+soft,360,318,217,42,101,0.8833333333333333,0.6823899371069182,0.6027777777777777,46.0,3.0,121.0,0.2155,42,101
