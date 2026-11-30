@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "sizes": [12, 24, 36],
+  "hazard_densities": [0.15, 0.35],
+  "development": {"seed_base": 10000, "replicates_per_setting": 8},
+  "test": {"seed_base": 50000, "replicates_per_setting": 20},
+  "seed_formula": "seed_base + 1000 * size_index + 100 * density_index + replicate_index (all indices start at 0)",
+  "budgets": {"zero": [0, 1], "tight": [1, 3], "loose": [1, 1]},
+  "budget_formula": "floor((side_length - 1) * numerator / denominator), in exposure units",
+  "lambda_candidates": [0, 0.25, 0.5, 1, 2, 4, 8],
+  "tuning_rule": "Maximize compliant routes across development map-budget cases. Break ties by the lowest total length across all returned routes (each map weighted once per budget), then by the smallest lambda.",
+  "test_repeats": 3,
+  "runtime_definition": "Median of three single-call wall-clock measurements using perf_counter_ns, including search and returned-path reconstruction, excluding map generation, external audits and file I/O. Rotate planner order across repetitions."
+}
