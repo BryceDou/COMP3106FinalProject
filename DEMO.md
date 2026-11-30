@@ -54,9 +54,17 @@ If live input is inconvenient on the projector, each transition is also availabl
 
 **Held-out results to explain.** There were 120 test maps and three caps per map. Hard search returned 217 compliant routes in 360 attempts. Its compliance among returned routes was 217/217. Soft search matched that all-case yield, then returned 101 more routes that breached the cap. Distance-only search met the cap in 58/360 cases. On the 217 hard-feasible pairs, 193 could keep the unrestricted shortest distance and 24 required a detour. The mean increase was 0.46 moves, with a maximum of 10. On the 217 pairs where both soft and hard met the cap, soft took more steps in 80 cases. These statements describe this test split.
 
-**Command rehearsal.** A local Windows PowerShell run using Python 3.15.2 timed the two preflight commands together at 0.37 seconds. The scripted live sequence, seeded run and CSV display took 0.40 seconds together with output captured. The run showed every transition and the expected status of both failure cases. These are one-run machine timings with the listed keystrokes piped to standard input. The eight-minute table budgets the student's narration, interaction and screen sharing. The presenter still needs to clock a spoken rehearsal with the equipment for the appointment.
+**Command rehearsal.** A local Windows PowerShell run using Python 3.15.2 timed the two preflight commands together at 0.43 seconds. The scripted live sequence, seeded run and CSV display took 0.41 seconds together with output captured. The additional Q&A case took 0.18 seconds. The run showed every transition and the expected status of both failure cases. These are one-run machine timings with the listed keystrokes piped to standard input. The eight-minute table budgets the student's narration, interaction and screen sharing. The presenter still needs to clock a spoken rehearsal with the equipment for the appointment.
 
 ## Five minutes of technical questions
+
+**Optional live answer.** If asked whether the soft planner can miss a feasible route, run this hand-built teaching example. It is outside the development and test sets.
+
+```powershell
+python -m warehouse.demo run --case price --budget 0
+```
+
+The direct route takes 2 moves and incurs 1 unit of exposure. With the locked weight of 8, its soft cost is 10. The clean detour takes 12 moves and costs 12. Soft search therefore picks the direct route and breaches the cap. Hard search returns the 12-move detour with zero exposure. This example shows why equal compliant counts on the held-out grids were an empirical result.
 
 | Topic | Presenter answer |
 |---|---|

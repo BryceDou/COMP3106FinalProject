@@ -31,13 +31,17 @@ def solve(grid: Grid, method: str, budget: int, weight: float = 1.0) -> Result:
         raise ValueError("Use method 'shortest', 'soft', or 'hard'.")
     if type(budget) is not int or budget < 0:
         raise ValueError("Budget must be a nonnegative integer.")
-    if not isfinite(weight) or weight < 0:
+    if weight < 0 or (not isinstance(weight, int) and not isfinite(weight)):
         raise ValueError("Weight must be finite and nonnegative.")
 
     goal_row, goal_col = grid.goal
+    # Scale the weighted objective and its heuristic by the same positive
+    # denominator. Exact integer priorities avoid overflow and lost unit costs
+    # for extreme but finite soft weights, preserving the order of paths.
+    penalty_price, step_price = weight.as_integer_ratio() if method == "soft" else (0, 1)
 
     def heuristic(position: Position) -> int:
-        return abs(position[0] - goal_row) + abs(position[1] - goal_col)
+        return step_price * (abs(position[0] - goal_row) + abs(position[1] - goal_col))
 
     source: State = (grid.start, 0)
     best = {source: 0}
@@ -67,8 +71,7 @@ def solve(grid: Grid, method: str, budget: int, weight: float = 1.0) -> Result:
             if new_used > budget:
                 continue
             successor = (neighbor, new_used)
-            move_cost = 1 + weight * penalty if method == "soft" else 1
-            new_cost = cost + move_cost
+            new_cost = cost + step_price + penalty_price * penalty
             if new_cost >= best.get(successor, inf):
                 continue
             best[successor] = new_cost

@@ -99,6 +99,18 @@ class PlannerTests(unittest.TestCase):
                              (((0, 0),), 0, 0, 1))
         self.assertEqual(shortest_feasible_length(grid, 0), 0)
 
+    def test_extreme_finite_weights_preserve_soft_objective(self):
+        # A required hazard remains traversable even when its priced cost
+        # would overflow a float. A tiny positive price still breaks a tie.
+        forced = fixture("infeasible")
+        result = solve(forced, "soft", 0, weight=1e308)
+        self.verify_result(forced, result)
+        self.assertEqual((result.length, result.exposure), (4, 2))
+        tied = Grid(((0, 1), (0, 0)), (0, 0), (1, 1))
+        result = solve(tied, "soft", 0, weight=5e-324)
+        self.verify_result(tied, result)
+        self.assertEqual((result.length, result.exposure), (2, 0))
+
     def test_route_audit_handles_invalid_steps_and_repeated_entries(self):
         grid = Grid(((0, 2, 0), (0, -1, 0)), (0, 0), (0, 2))
         walk = ((0, 0), (0, 1), (0, 0), (0, 1), (0, 2))
