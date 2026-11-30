@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.demo-venv/
+tmp/
+# Course-supplied materials stay local. Source files for the project are tracked.
+/COMP3106_F26_Project.pdf
+/AI_Project_Rubric.pdf
+/COMP3106_Codex_Prompt.md
