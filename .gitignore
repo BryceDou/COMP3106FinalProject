@@ -3,7 +3,11 @@ __pycache__/
 .venv*/
 .demo-venv/
 tmp/
+/results/*
+!/results/locked_lambda.json
 # Course-supplied materials stay local. Source files for the project are tracked.
+/LectureMaterials/
+/output/
 /COMP3106_F26_Project.pdf
 /AI_Project_Rubric.pdf
 /COMP3106_Codex_Prompt.md
